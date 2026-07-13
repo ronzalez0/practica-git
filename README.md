@@ -10,3 +10,5 @@ Aprender el flujo básico de Git.
 - git add
 - git commit
 - git push
+
+const VERSION_TELEMATICA = "1.0.1";
